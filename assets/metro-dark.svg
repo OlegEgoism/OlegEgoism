@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="390" viewBox="0 0 1000 390" role="img" aria-label="Oleg Pustovalov, Python Developer and Data Engineer. Technology stack as a metro map.">
+<style>@media (prefers-reduced-motion:reduce){.train{display:none}}</style>
+<rect width="1000" height="390" rx="12" fill="#12161f"/>
+<text x="40" y="66" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="-1" fill="#f2f4f8">Oleg Pustovalov</text>
+<text x="42" y="96" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="18" fill="#a3adbd">Python Developer · Data Engineer</text>
+<path d="M640 52h26" stroke="#ffc53d" stroke-width="7" stroke-linecap="round"/><text x="678" y="57" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="14" fill="#f2f4f8">Languages &amp; web</text>
+<path d="M810 52h26" stroke="#4d9dff" stroke-width="7" stroke-linecap="round"/><text x="848" y="57" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="14" fill="#f2f4f8">Databases</text>
+<path d="M640 82h26" stroke="#ff6b4a" stroke-width="7" stroke-linecap="round"/><text x="678" y="87" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="14" fill="#f2f4f8">Pipelines &amp; infra</text>
+<path d="M810 82h26" stroke="#2fc79a" stroke-width="7" stroke-linecap="round"/><text x="848" y="87" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="14" fill="#f2f4f8">BI &amp; catalog</text>
+<path id="l0" d="M40 241H90Q96 241 100 237L173 164Q177 160 183 160H940" fill="none" stroke="#ffc53d" stroke-width="7" stroke-linejoin="round"/>
+<path d="M940 151v18" stroke="#ffc53d" stroke-width="7"/>
+<path id="l1" d="M40 249H100Q106 249 110 245L129 226Q133 222 139 222H940" fill="none" stroke="#4d9dff" stroke-width="7" stroke-linejoin="round"/>
+<path d="M940 213v18" stroke="#4d9dff" stroke-width="7"/>
+<path id="l2" d="M40 257H100Q106 257 110 261L129 280Q133 284 139 284H940" fill="none" stroke="#ff6b4a" stroke-width="7" stroke-linejoin="round"/>
+<path d="M940 275v18" stroke="#ff6b4a" stroke-width="7"/>
+<path id="l3" d="M40 265H90Q96 265 100 269L173 342Q177 346 183 346H754" fill="none" stroke="#2fc79a" stroke-width="7" stroke-linejoin="round"/>
+<path d="M754 337v18" stroke="#2fc79a" stroke-width="7"/>
+<path d="M289 160V222" stroke="#f2f4f8" stroke-width="9"/><path d="M289 160V222" stroke="#12161f" stroke-width="4"/>
+<path d="M568 222V284" stroke="#f2f4f8" stroke-width="9"/><path d="M568 222V284" stroke="#12161f" stroke-width="4"/>
+<path d="M289 284V346" stroke="#f2f4f8" stroke-width="9"/><path d="M289 284V346" stroke="#12161f" stroke-width="4"/>
+<rect class="train" x="-11" y="-2.5" width="22" height="5" rx="2.5" fill="#fff"><animateMotion dur="17s" begin="-0.0s" repeatCount="indefinite" rotate="auto"><mpath href="#l0"/></animateMotion></rect>
+<rect class="train" x="-11" y="-2.5" width="22" height="5" rx="2.5" fill="#fff"><animateMotion dur="17s" begin="-8.5s" repeatCount="indefinite" rotate="auto"><mpath href="#l0"/></animateMotion></rect>
+<rect class="train" x="-11" y="-2.5" width="22" height="5" rx="2.5" fill="#fff"><animateMotion dur="20s" begin="-2.0s" repeatCount="indefinite" rotate="auto"><mpath href="#l1"/></animateMotion></rect>
+<rect class="train" x="-11" y="-2.5" width="22" height="5" rx="2.5" fill="#fff"><animateMotion dur="20s" begin="-12.0s" repeatCount="indefinite" rotate="auto"><mpath href="#l1"/></animateMotion></rect>
+<rect class="train" x="-11" y="-2.5" width="22" height="5" rx="2.5" fill="#fff"><animateMotion dur="18s" begin="-4.0s" repeatCount="indefinite" rotate="auto"><mpath href="#l2"/></animateMotion></rect>
+<rect class="train" x="-11" y="-2.5" width="22" height="5" rx="2.5" fill="#fff"><animateMotion dur="18s" begin="-13.0s" repeatCount="indefinite" rotate="auto"><mpath href="#l2"/></animateMotion></rect>
+<rect class="train" x="-11" y="-2.5" width="22" height="5" rx="2.5" fill="#fff"><animateMotion dur="15s" begin="-6.0s" repeatCount="indefinite" rotate="auto"><mpath href="#l3"/></animateMotion></rect>
+<rect class="train" x="-11" y="-2.5" width="22" height="5" rx="2.5" fill="#fff"><animateMotion dur="15s" begin="-13.5s" repeatCount="indefinite" rotate="auto"><mpath href="#l3"/></animateMotion></rect>
+<circle cx="196" cy="160" r="5.5" fill="#12161f" stroke="#f2f4f8" stroke-width="2.5"/>
+<text x="196" y="145" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#f2f4f8">JavaScript</text>
+<circle cx="289" cy="160" r="8" fill="#12161f" stroke="#f2f4f8" stroke-width="3"/>
+<text x="289" y="145" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#f2f4f8">SQL</text>
+<circle cx="382" cy="160" r="5.5" fill="#12161f" stroke="#f2f4f8" stroke-width="2.5"/>
+<text x="382" y="145" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#f2f4f8">Django</text>
+<circle cx="475" cy="160" r="5.5" fill="#12161f" stroke="#f2f4f8" stroke-width="2.5"/>
+<text x="475" y="145" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#f2f4f8">FastAPI</text>
+<circle cx="568" cy="160" r="5.5" fill="#12161f" stroke="#f2f4f8" stroke-width="2.5"/>
+<text x="568" y="145" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#f2f4f8">Flask</text>
+<circle cx="661" cy="160" r="5.5" fill="#12161f" stroke="#f2f4f8" stroke-width="2.5"/>
+<text x="661" y="145" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#f2f4f8">Streamlit</text>
+<circle cx="754" cy="160" r="5.5" fill="#12161f" stroke="#f2f4f8" stroke-width="2.5"/>
+<text x="754" y="145" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#f2f4f8">React</text>
+<circle cx="847" cy="160" r="5.5" fill="#12161f" stroke="#f2f4f8" stroke-width="2.5"/>
+<text x="847" y="145" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#f2f4f8">Bootstrap</text>
+<circle cx="940" cy="160" r="5.5" fill="#12161f" stroke="#f2f4f8" stroke-width="2.5"/>
+<text x="940" y="145" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#f2f4f8">CSS</text>
+<circle cx="196" cy="222" r="5.5" fill="#12161f" stroke="#f2f4f8" stroke-width="2.5"/>
+<text x="196" y="207" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#f2f4f8">Greenplum</text>
+<circle cx="289" cy="222" r="8" fill="#12161f" stroke="#f2f4f8" stroke-width="3"/>
+<text x="289" y="247" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#f2f4f8">PostgreSQL</text>
+<circle cx="382" cy="222" r="5.5" fill="#12161f" stroke="#f2f4f8" stroke-width="2.5"/>
+<text x="382" y="207" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#f2f4f8">ClickHouse</text>
+<circle cx="475" cy="222" r="5.5" fill="#12161f" stroke="#f2f4f8" stroke-width="2.5"/>
+<text x="475" y="207" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#f2f4f8">YDB</text>
+<circle cx="568" cy="222" r="8" fill="#12161f" stroke="#f2f4f8" stroke-width="3"/>
+<text x="568" y="207" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#f2f4f8">Hive</text>
+<circle cx="661" cy="222" r="5.5" fill="#12161f" stroke="#f2f4f8" stroke-width="2.5"/>
+<text x="661" y="207" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#f2f4f8">MongoDB</text>
+<circle cx="754" cy="222" r="5.5" fill="#12161f" stroke="#f2f4f8" stroke-width="2.5"/>
+<text x="754" y="207" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#f2f4f8">Redis</text>
+<circle cx="847" cy="222" r="5.5" fill="#12161f" stroke="#f2f4f8" stroke-width="2.5"/>
+<text x="847" y="207" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#f2f4f8">MySQL</text>
+<circle cx="940" cy="222" r="5.5" fill="#12161f" stroke="#f2f4f8" stroke-width="2.5"/>
+<text x="940" y="207" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#f2f4f8">SQLite</text>
+<circle cx="196" cy="284" r="5.5" fill="#12161f" stroke="#f2f4f8" stroke-width="2.5"/>
+<text x="196" y="269" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#f2f4f8">NiFi</text>
+<circle cx="289" cy="284" r="8" fill="#12161f" stroke="#f2f4f8" stroke-width="3"/>
+<text x="289" y="269" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#f2f4f8">Airflow</text>
+<circle cx="382" cy="284" r="5.5" fill="#12161f" stroke="#f2f4f8" stroke-width="2.5"/>
+<text x="382" y="269" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#f2f4f8">Spark</text>
+<circle cx="475" cy="284" r="5.5" fill="#12161f" stroke="#f2f4f8" stroke-width="2.5"/>
+<text x="475" y="269" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#f2f4f8">GitHub</text>
+<circle cx="568" cy="284" r="8" fill="#12161f" stroke="#f2f4f8" stroke-width="3"/>
+<text x="568" y="309" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#f2f4f8">Hadoop</text>
+<circle cx="661" cy="284" r="5.5" fill="#12161f" stroke="#f2f4f8" stroke-width="2.5"/>
+<text x="661" y="269" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#f2f4f8">Docker</text>
+<circle cx="754" cy="284" r="5.5" fill="#12161f" stroke="#f2f4f8" stroke-width="2.5"/>
+<text x="754" y="269" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#f2f4f8">Podman</text>
+<circle cx="847" cy="284" r="5.5" fill="#12161f" stroke="#f2f4f8" stroke-width="2.5"/>
+<text x="847" y="269" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#f2f4f8">Kubernetes</text>
+<circle cx="940" cy="284" r="5.5" fill="#12161f" stroke="#f2f4f8" stroke-width="2.5"/>
+<text x="940" y="269" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#f2f4f8">GitLab</text>
+<circle cx="196" cy="346" r="5.5" fill="#12161f" stroke="#f2f4f8" stroke-width="2.5"/>
+<text x="196" y="331" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#f2f4f8">Superset</text>
+<circle cx="289" cy="346" r="8" fill="#12161f" stroke="#f2f4f8" stroke-width="3"/>
+<text x="289" y="371" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#f2f4f8">DataHub</text>
+<circle cx="382" cy="346" r="5.5" fill="#12161f" stroke="#f2f4f8" stroke-width="2.5"/>
+<text x="382" y="331" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#f2f4f8">Grafana</text>
+<circle cx="475" cy="346" r="5.5" fill="#12161f" stroke="#f2f4f8" stroke-width="2.5"/>
+<text x="475" y="331" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#f2f4f8">Power BI</text>
+<circle cx="568" cy="346" r="5.5" fill="#12161f" stroke="#f2f4f8" stroke-width="2.5"/>
+<text x="568" y="331" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#f2f4f8">Metabase</text>
+<circle cx="661" cy="346" r="5.5" fill="#12161f" stroke="#f2f4f8" stroke-width="2.5"/>
+<text x="661" y="331" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#f2f4f8">icCube</text>
+<circle cx="754" cy="346" r="5.5" fill="#12161f" stroke="#f2f4f8" stroke-width="2.5"/>
+<text x="754" y="331" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#f2f4f8">eMondrian</text>
+<rect x="54" y="233" width="18" height="40" rx="9" fill="#12161f" stroke="#f2f4f8" stroke-width="3"/><text x="63" y="222" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#f2f4f8">Python</text></svg>
