@@ -1,4 +1,4 @@
-<img width="100%" src="assets/matrix.svg" alt="Oleg Pustovalov"/>
+<img width="100%" src="assets/solar.svg" alt="Oleg Pustovalov — Python Developer, Data Engineer">
 
 [//]: # (<p align="center">)
 
